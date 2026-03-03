@@ -1,0 +1,86 @@
+{
+  "projectType": "api-service",
+  "projectName": "Doc Optimizer Server",
+  "projectDescription": "REST API for asynchronous document optimization with S3 storage and Lambda processing",
+  "theme": "aspen",
+  "primaryColor": "#2D5B8E",
+  "lightColor": "#4A90E2",
+  "darkColor": "#1A3A5C",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/uploading-documents",
+              "guides/processing-documents",
+              "guides/checking-status",
+              "guides/downloading-results"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/aws-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/upload-url",
+              "api/process",
+              "api/status",
+              "api/download"
+            ]
+          },
+          {
+            "group": "Middleware",
+            "pages": [
+              "api/authentication",
+              "api/rate-limiting"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "api/s3-service",
+              "api/lambda-service",
+              "api/dynamo-service"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Presigned S3 URLs for secure document uploads",
+    "Asynchronous Lambda-based document processing",
+    "Three optimization levels (low, medium, high)",
+    "API key authentication with usage tracking",
+    "Rate limiting (50 requests per 15 minutes)",
+    "Job status tracking with DynamoDB",
+    "Secure download URLs for processed documents"
+  ],
+  "publicApiSurface": [
+    "POST /api/upload-url - Generate presigned upload URL",
+    "POST /api/process - Start document processing",
+    "GET /api/status/:jobId - Check processing status",
+    "GET /api/download/:jobId - Get download URL for processed document"
+  ]
+}

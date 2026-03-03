@@ -1,0 +1,83 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Doc Optimizer Server",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#2D5B8E",
+    "light": "#4A90E2",
+    "dark": "#1A3A5C"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/olu-v2/doc-optimizer-server"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/olu-v2/doc-optimizer-server"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/uploading-documents",
+              "guides/processing-documents",
+              "guides/checking-status",
+              "guides/downloading-results"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/aws-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/upload-url",
+              "api/process",
+              "api/status",
+              "api/download"
+            ]
+          },
+          {
+            "group": "Middleware",
+            "pages": [
+              "api/authentication",
+              "api/rate-limiting"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "api/s3-service",
+              "api/lambda-service",
+              "api/dynamo-service"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
